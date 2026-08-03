@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>مقياس اضطراب الشخصية الحدية</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+  <div class="card">
+
+    <section id="welcomePage" class="page">
+
+      <div class="welcome-card">
+
+        <img src="me-large.png" class="welcome-img" alt="د. أحمد حمزة">
+
+        <h1>مقياس اضطراب الشخصية الحدية</h1>
+        <h2>Borderline Personality Disorder Scale</h2>
+
+        <h3>د. أحمد حمزة</h3>
+
+        <p>اختصاصي العلاج النفسي</p>
+        <p>أستاذ علم النفس المرضي</p>
+
+        <h4>وفق DSM-5-TR</h4>
+
+        <p>2025</p>
+
+        <button id="startTestBtn">ابدأ الاختبار</button>
+
+      </div>
+
+    </section>
+
+    <main id="testPage" class="page">
+
+      <div class="test-header">
+        <div class="test-icon">مقياس</div>
+
+        <div class="test-title">
+          مقياس اضطراب الشخصية الحدية
+        </div>
+      </div>
+
+      <div class="progress">
+        <i id="progressBar"></i>
+      </div>
+
+      <div class="question-box">
+
+        <div class="qnum" id="qNum">1</div>
+
+        <div class="qcontent">
+
+          <h2 id="qTitle"></h2>
+
+          <div class="choices" id="choices"></div>
+
+          <div class="actions">
+            <button id="prevBtn">السابق</button>
+            <button id="nextBtn">التالي</button>
+          </div>
+
+        </div>
+
+      </div>
+
+    </main>
+<section id="resultSection" class="page">
+
+  <div class="result-inner">
+
+    <div class="circle" id="resultCircle">
+      0%
+    </div>
+
+    <h2 id="resultTitle">نتيجة الاختبار</h2>
+
+    <div class="result-card">
+
+      <p>
+        <strong>الدرجة الخام:</strong>
+        <span id="rawScore">0</span> / 335
+      </p>
+
+      <p>
+        <strong>تصنيف النتيجة:</strong>
+        <span id="resultLevel"></span>
+      </p>
+
+      <p id="resultDescription"></p>
+
+      <div class="warning-box">
+        ⚠️ هذه النتيجة أداة مساعدة في التقييم وليست تشخيصًا نهائيًا،
+        ويجب تفسيرها بواسطة مختص نفسي مؤهل.
+      </div>
+
+    </div>
+
+    <div class="result-actions">
+
+      <button id="restartBtn">
+        إعادة الاختبار
+      </button>
+
+      <button id="pdfBtn">
+        حفظ النتيجة PDF
+      </button>
+
+    </div>
+
+  </div>
+
+</section>
+
+  </div>
+</div>
+
+<script src="questions.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
